@@ -11,7 +11,7 @@ export default function Search() {
   const [hobbies, setHobbies] = useState(["Video Games", "Dancing"]);
   const [sports, setSports] = useState(["Football", "Slides"]);
   const [otherInterest, setOtherInterest] = useState("");
-  const [distance, setDistance] = useState(2); // km
+  const [distance, setDistance] = useState(2); 
 
   const toggleItem = (item, list, setList) => {
     setList(

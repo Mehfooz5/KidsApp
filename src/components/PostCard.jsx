@@ -7,9 +7,12 @@ export default function PostCard({ name, time, text, image }) {
         <p className="text-xs text-gray-400">{time}</p>
       </div>
 
+
+
       {/* Image */}
-      {image && (
+      {image  && (
         <div className="h-56 bg-gray-200 flex items-center justify-center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNubLmqdOK9pZWU-2IiD20cuSIdUUDi9-NvQ&s"  alt="" />
           <span className="text-gray-400 text-sm">Image</span>
         </div>
       )}

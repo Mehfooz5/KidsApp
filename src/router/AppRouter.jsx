@@ -8,22 +8,18 @@ import SignupDetails from "../pages/SignupDetails";
 import SetLocation from "../pages/SetLocation";
 import AddChild from "../pages/AddChild";
 
-/* App pages */
 import Home from "../pages/Home";
 import PostActivity from "../pages/PostActivity";
 import Search from "../pages/Search";
 import SearchResults from "../pages/SearchResults";
 import MyChild from "../pages/MyChild";
 import MyKids from "../pages/MyKids";
-
-/* New */
-import Profile from "../pages/Profile"; // create later
+import Profile from "../pages/Profile"; 
 
 export default function AppRouter() {
   return (
     <BrowserRouter>
       <Routes>
-        {/* ---------- Auth Flow ---------- */}
         <Route path="/" element={<Welcome />} />
         <Route path="/login" element={<Login />} />
         <Route path="/otp" element={<OtpVerify />} />
@@ -31,7 +27,6 @@ export default function AppRouter() {
         <Route path="/set-location" element={<SetLocation />} />
         <Route path="/add-child" element={<AddChild />} />
 
-        {/* ---------- Main App ---------- */}
         <Route path="/home" element={<Home />} />
         <Route path="/post" element={<PostActivity />} />
         <Route path="/search" element={<Search />} />
@@ -40,13 +35,11 @@ export default function AppRouter() {
         <Route path="/my-kids" element={<MyKids />} />
         <Route path="/profile" element={<Profile />} />
 
-        {/* ---------- Logout ---------- */}
         <Route
           path="/logout"
           element={<Navigate to="/login" replace />}
         />
 
-        {/* ---------- Fallback ---------- */}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
